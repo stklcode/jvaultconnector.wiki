@@ -57,7 +57,7 @@ The connector currently supports four authorization methods.
  AppRole role = new AppRoleBuilder("role-name").build();
  
  // Write the new role to Vault.
- boolean createSuccess = connector.createAppRole(role);
+ boolean created = connector.createAppRole(role);
  
  // Lookup the role by name.
  AppRoleResponse res = connector.lookupAppRole("role-name");
@@ -66,7 +66,7 @@ The connector currently supports four authorization methods.
  AppRoleSecretResponse secret = connector.createAppRoleSecret("role-name");
  
  // Destroy the secret.
- boolean destroySuccess = connector.destroyAppRoleSecret("role-name", secret.getSecret().getId());
+ boolean destroyed = connector.destroyAppRoleSecret("role-name", secret.getSecret().getId());
 ```
 
  #### AppID

@@ -26,7 +26,7 @@ For internal sites or to enforce a specific CA you might provide a custom CA cer
 
 ```java
  VaultConnector connector = VaultConnectorBuilder.http()
-   .withHost("vaultexample.com")
+   .withHost("vault.example.com")
    .withPort(8200)
    .withTrustedCA(Paths.get("/path/to/CA.pem"))
    .build();
@@ -43,7 +43,7 @@ This feature supports the default Vault environment variables:
 * `VAULT_TOKEN`       - Token for automatic authentication.
 
 ```java
- VaultConnector vault = VaultConnectorBuilder.http()
+ VaultConnector connector = VaultConnectorBuilder.http()
    .fromEnv()
    .build();
 

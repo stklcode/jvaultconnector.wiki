@@ -24,7 +24,7 @@ Several common features have been abstracted to reduce overhead code.
  data.put("attr2", 42);
  connector.write("secret/to/write", data);
  
- // Delete a secret-
+ // Delete a secret.
  connector.deleteSecret("secret/to/delete");
 ```
 
@@ -65,7 +65,7 @@ Several common features have been abstracted to reduce overhead code.
  // Delete specifc secret version(s). undelete...() and destroy...() also available.
  connector.deleteSecretVersions("mount", "to/delete", 1, 2, 4);
 ```
-#### Read database credentials.
+#### Read database credentials
 
 ```java
  // For arbitrary mount point.
