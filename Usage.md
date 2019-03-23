@@ -11,3 +11,4 @@ For a complete guide refer to the API docs.
 ### Topics:
 * [[Connection|Usage Connection]]
 * [[Authorization|Usage Authorization]]
+* [[Secrets|Usage Secrets]]

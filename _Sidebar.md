@@ -5,3 +5,4 @@
 # [[Usage Examples|Usage]]
 * [[Connection|Usage Connection]]
 * [[Authorization|Usage Authorization]]
+* [[Secrets|Usage Secrets]]
