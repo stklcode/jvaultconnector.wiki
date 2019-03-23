@@ -27,13 +27,3 @@ Java Vault Connector is a connector library for [Vault](https://www.vaultproject
     * SQL secret handling
 * Connector Factory with builder pattern
 * Tested against Vault 1.1.0
-
-## Links
-
-[Project Page](http://jvault.stklcode.de)
-
-[JavaDoc API](http://jvault.stklcode.de/apidocs/)
-
-## License
-
-The project is licensed under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0).
