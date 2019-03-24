@@ -54,7 +54,7 @@ The connector currently supports four authorization methods.
 
  ```java
  // Create new role using the builder. Supports all current role parameters.
- AppRole role = new AppRoleBuilder("role-name").build();
+ AppRole role = AppRole.builder("role-name").build();
  
  // Write the new role to Vault.
  boolean created = connector.createAppRole(role);
