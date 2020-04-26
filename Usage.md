@@ -12,3 +12,4 @@ For a complete guide refer to the API docs.
 * [[Connection|Usage Connection]]
 * [[Authorization|Usage Authorization]]
 * [[Secrets|Usage Secrets]]
+* [[Secrets|Usage Tokens]]
