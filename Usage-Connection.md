@@ -5,7 +5,7 @@
 ### Connection
 
 The package features an HTTP connector by default.
-To establish connection to your Vault cluter, the connector needs to be instantiated with the relevant parameters.
+To establish connection to your Vault cluster, the connector needs to be instantiated with the relevant parameters.
 
 To do so, use the builder to configure your connector.
 
@@ -34,7 +34,7 @@ For internal sites or to enforce a specific CA you might provide a custom CA cer
 
 #### Configuration from environment variables
 
-It is also possible to provide the configuraiton externally through environment variables.
+It is also possible to provide the configuration externally through environment variables.
 This feature supports the default Vault environment variables:
 
 * `VAULT_ADDR`        - URL to Vault cluster (e.g. _https://vault.example.com:8200_)

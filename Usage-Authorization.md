@@ -26,7 +26,7 @@ The connector currently supports four authorization methods.
                     .withId("token-id")
                     .withDisplayName("token name")
                     .build();
- // Write token to Vault (orphan creatin and role binding possible).
+ // Write token to Vault (orphan creation and role binding possible).
  AuthResponse createResponse = connector.createToken(token);
 ```
 

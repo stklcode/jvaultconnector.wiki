@@ -62,7 +62,7 @@ Several common features have been abstracted to reduce overhead code.
  // Update metadata to maximum Versions 10 and enforce CAS.
  connector.updateSecretMetadata("mount", "to/write", 10, true);
  
- // Delete specifc secret version(s). undelete...() and destroy...() also available.
+ // Delete specific secret version(s). undelete...() and destroy...() also available.
  connector.deleteSecretVersions("mount", "to/delete", 1, 2, 4);
 ```
 #### Read database credentials
