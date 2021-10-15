@@ -13,7 +13,7 @@ To do so, use the builder to configure your connector.
 
 ```java
  // Instantiate using builder pattern style factory (TLS enabled by default)
- VaultConnector connector = VaultConnectorBuilder.http()
+ VaultConnector connector = HTTPVaultConnector.builder()
    .withHost("vault.example.com")   // Default: 127.0.0.1
    .withPort(8200)                  // Default: 8200
    .withTLS()                       // Default. Possible without TLS and with explicit version.
@@ -22,10 +22,10 @@ To do so, use the builder to configure your connector.
 
 #### Provide custom CA certificate
 
-For internal sites or to enforce a specific CA you might provide a custom CA certificate to trust.
+For internal sites or to enforce a specific CA you might provide a custom CA certificate to trust as `Path`  or `X509Certificate`.
 
 ```java
- VaultConnector connector = VaultConnectorBuilder.http()
+ VaultConnector connector = HTTPVaultConnector.builder()
    .withHost("vault.example.com")
    .withPort(8200)
    .withTrustedCA(Paths.get("/path/to/CA.pem"))
@@ -43,12 +43,12 @@ This feature supports the default Vault environment variables:
 * `VAULT_TOKEN`       - Token for automatic authentication.
 
 ```java
- VaultConnector connector = VaultConnectorBuilder.http()
+ VaultConnector connector = HTTPVaultConnector.builder()
    .fromEnv()
    .build();
 
  // Or with automatic authentication.
- VaultConnector connector = VaultConnectorBuilder.http()
+ VaultConnector connector = HTTPVaultConnector.builder()
    .fromEnv()
    .buildAndAuth();
 ```

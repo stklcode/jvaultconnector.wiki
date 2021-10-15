@@ -1,4 +1,4 @@
-Licensed under [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+Licensed under [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 &bull;
 [Project Page](http://jvault.stklcode.de)
 &bull;
