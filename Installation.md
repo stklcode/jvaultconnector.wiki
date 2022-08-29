@@ -12,16 +12,16 @@ The connector is published at Maven Central and may be included into your projec
 <dependency>
     <groupId>de.stklcode.jvault</groupId>
     <artifactId>jvault-connector</artifactId>
-    <version>1.0.0</version>
+    <version>1.1.1</version>
 </dependency>
 ```
 
 ### Gradle Dependency
 ```groovy
-compile group: 'de.stklcode.jvault', name: 'jvault-connector', version: '1.0.0'
+compile group: 'de.stklcode.jvault', name: 'jvault-connector', version: '1.1.1'
 ``` 
 
 ### SBT Dependency
 ```
-libraryDependencies += "de.stklcode.jvault" % "jvault-connector" % "1.0.0"
+libraryDependencies += "de.stklcode.jvault" % "jvault-connector" % "1.1.1"
 ```
